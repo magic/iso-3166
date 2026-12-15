@@ -81,7 +81,11 @@ first publish
 - add typescript and @magic/lint
 - update dependencies
 
-#### 0.0.7 - unreleased
+#### 0.0.7
+
+- update dependencies
+
+#### 0.0.8 - unreleased
 
 ...
 
