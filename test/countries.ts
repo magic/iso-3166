@@ -1,5 +1,4 @@
 import { deep, is } from '@magic/test'
-
 import slugify from '@magic-libraries/slugify'
 
 import { countries } from '../src/index.mjs'
